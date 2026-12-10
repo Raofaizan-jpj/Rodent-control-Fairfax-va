@@ -7,6 +7,7 @@
 :root {
   --t6-green: #a9df59;
   --t6-green-dark: #94cc42;
+  --t6-green-text: #4c7a0e;
   --t6-green-soft: #eaf7d2;
   --t6-ink: #172207;
   --t6-text: #172207;
@@ -101,7 +102,7 @@ a {
   transition: color 0.2s ease;
 }
 a:hover {
-  color: var(--t6-green-dark);
+  color: var(--t6-green-text);
 }
 p {
   margin: 0 0 1em;
@@ -458,7 +459,7 @@ h4 {
   border-color: var(--t6-ink);
 }
 .t6-stars {
-  color: var(--t6-green-dark);
+  color: var(--t6-green-text);
   display: inline-flex;
   gap: 1px;
 }
@@ -674,7 +675,7 @@ h4 {
   font-weight: 800;
   font-size: 3.5rem;
   line-height: 1;
-  color: var(--t6-green);
+  color: var(--t6-green-text);
   letter-spacing: -0.04em;
   display: block;
   margin-bottom: 0.5rem;
