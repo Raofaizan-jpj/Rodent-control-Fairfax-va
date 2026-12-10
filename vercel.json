@@ -1,0 +1,76 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/locations.html",
+      "destination": "/locations",
+      "permanent": true
+    },
+    {
+      "source": "/mouse-extermination.html",
+      "destination": "/mouse-extermination",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/rat-extermination.html",
+      "destination": "/rat-extermination",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-control-fairfax-va-rodent-control-fairfax-station-va.html",
+      "destination": "/rodent-control-fairfax-va-rodent-control-fairfax-station-va",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-control-fairfax-va-rodent-control-northern-virginia.html",
+      "destination": "/rodent-control-fairfax-va-rodent-control-northern-virginia",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-droppings-cleanup.html",
+      "destination": "/rodent-droppings-cleanup",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-exclusion.html",
+      "destination": "/rodent-exclusion",
+      "permanent": true
+    },
+    {
+      "source": "/rodent-removal.html",
+      "destination": "/rodent-removal",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    }
+  ]
+}
