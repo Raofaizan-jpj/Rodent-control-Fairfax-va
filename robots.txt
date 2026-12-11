@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://rodentcontrolfairfaxvirginia.com/sitemap.xml
+Sitemap: https://www.rodentcontrolfairfaxvirginia.com/sitemap.xml
