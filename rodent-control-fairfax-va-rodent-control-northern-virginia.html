@@ -294,14 +294,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 <style id="trust-strip-redesign">
-.t6-trust-strip{background:#f7f9f3!important;padding:1.25rem 0!important}
-.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:.85rem!important}
-.t6-trust-item{display:flex!important;align-items:center!important;gap:.8rem!important;background:#fff!important;border:1px solid #e4ead9!important;border-radius:14px!important;padding:.95rem 1.05rem!important;box-shadow:0 1px 3px rgba(30,45,20,.05)!important}
-.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:50%!important;background:#eaf3dc!important;color:#4a6b2a!important}
+.t6-trust-strip{background:#fff!important;padding:0!important;border-bottom:1px solid #e8ede0!important}
+.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:0!important}
+.t6-trust-item{display:flex!important;align-items:center!important;gap:.75rem!important;background:transparent!important;border:0!important;border-left:1px solid #e8ede0!important;border-radius:0!important;padding:1.1rem 1.25rem!important;box-shadow:none!important}
+.t6-trust-item:first-child{border-left:0!important;padding-left:0!important}
+.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:38px!important;height:38px!important;flex:0 0 38px!important;border-radius:50%!important;background:#eef4e2!important;color:#4a6b2a!important}
 .t6-trust-item__label{display:block!important;font-size:.68rem!important;font-weight:600!important;letter-spacing:.09em!important;text-transform:uppercase!important;color:#7a8570!important;line-height:1.35!important}
 .t6-trust-item__value{display:block!important;font-size:.95rem!important;font-weight:600!important;color:#22301a!important;line-height:1.35!important}
-@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}}
-@media(max-width:520px){.t6-trust-item{padding:.8rem!important;gap:.65rem!important}.t6-trust-item__icon{width:36px!important;height:36px!important;flex-basis:36px!important}.t6-trust-item__value{font-size:.88rem!important}}
+@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}.t6-trust-item{padding:.9rem 1rem!important}.t6-trust-item:nth-child(3){border-left:0!important;padding-left:0!important}}
+@media(max-width:520px){.t6-trust-item{gap:.6rem!important;padding:.8rem .7rem!important}.t6-trust-item__icon{width:32px!important;height:32px!important;flex-basis:32px!important}.t6-trust-item__value{font-size:.86rem!important}}
 </style>
 </head>
   <body>
@@ -516,42 +517,7 @@
     </div>
   </section>
       
-<section class="t6-trust-strip" aria-label="Why customers trust us">
-  <div class="t6-container">
-    <div class="t6-trust-strip__grid">
-      
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Townhome shared walls</span>
-          <span class="t6-trust-item__value">Attic partitions checked</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Fairfax ZIP coverage</span>
-          <span class="t6-trust-item__value">22030 to 22039</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Colonials & wooded lots</span> <span class="t6-trust-item__value">Roofline entries</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Written estimate</span>
-          <span class="t6-trust-item__value">Scope before work</span>
-        </span>
-      </div>
-    </div>
-  </div>
-</section>
-      
-  <section class="t6-section t6-band-white">
+<section class="t6-section t6-band-white">
     <div class="t6-container">
       <div style="display:grid;gap:3rem;grid-template-columns:1fr;align-items:center;">
         <div data-sal="slide-right" class="t6-loc-img">

@@ -124,14 +124,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 <style id="trust-strip-redesign">
-.t6-trust-strip{background:#f7f9f3!important;padding:1.25rem 0!important}
-.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:.85rem!important}
-.t6-trust-item{display:flex!important;align-items:center!important;gap:.8rem!important;background:#fff!important;border:1px solid #e4ead9!important;border-radius:14px!important;padding:.95rem 1.05rem!important;box-shadow:0 1px 3px rgba(30,45,20,.05)!important}
-.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:50%!important;background:#eaf3dc!important;color:#4a6b2a!important}
+.t6-trust-strip{background:#fff!important;padding:0!important;border-bottom:1px solid #e8ede0!important}
+.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:0!important}
+.t6-trust-item{display:flex!important;align-items:center!important;gap:.75rem!important;background:transparent!important;border:0!important;border-left:1px solid #e8ede0!important;border-radius:0!important;padding:1.1rem 1.25rem!important;box-shadow:none!important}
+.t6-trust-item:first-child{border-left:0!important;padding-left:0!important}
+.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:38px!important;height:38px!important;flex:0 0 38px!important;border-radius:50%!important;background:#eef4e2!important;color:#4a6b2a!important}
 .t6-trust-item__label{display:block!important;font-size:.68rem!important;font-weight:600!important;letter-spacing:.09em!important;text-transform:uppercase!important;color:#7a8570!important;line-height:1.35!important}
 .t6-trust-item__value{display:block!important;font-size:.95rem!important;font-weight:600!important;color:#22301a!important;line-height:1.35!important}
-@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}}
-@media(max-width:520px){.t6-trust-item{padding:.8rem!important;gap:.65rem!important}.t6-trust-item__icon{width:36px!important;height:36px!important;flex-basis:36px!important}.t6-trust-item__value{font-size:.88rem!important}}
+@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}.t6-trust-item{padding:.9rem 1rem!important}.t6-trust-item:nth-child(3){border-left:0!important;padding-left:0!important}}
+@media(max-width:520px){.t6-trust-item{gap:.6rem!important;padding:.8rem .7rem!important}.t6-trust-item__icon{width:32px!important;height:32px!important;flex-basis:32px!important}.t6-trust-item__value{font-size:.86rem!important}}
 </style>
 </head>
   <body>

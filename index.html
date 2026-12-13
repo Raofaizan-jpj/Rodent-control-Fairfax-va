@@ -267,14 +267,15 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
 <style id="trust-strip-redesign">
-.t6-trust-strip{background:#f7f9f3!important;padding:1.25rem 0!important}
-.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:.85rem!important}
-.t6-trust-item{display:flex!important;align-items:center!important;gap:.8rem!important;background:#fff!important;border:1px solid #e4ead9!important;border-radius:14px!important;padding:.95rem 1.05rem!important;box-shadow:0 1px 3px rgba(30,45,20,.05)!important}
-.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:42px!important;height:42px!important;flex:0 0 42px!important;border-radius:50%!important;background:#eaf3dc!important;color:#4a6b2a!important}
+.t6-trust-strip{background:#fff!important;padding:0!important;border-bottom:1px solid #e8ede0!important}
+.t6-trust-strip__grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important;gap:0!important}
+.t6-trust-item{display:flex!important;align-items:center!important;gap:.75rem!important;background:transparent!important;border:0!important;border-left:1px solid #e8ede0!important;border-radius:0!important;padding:1.1rem 1.25rem!important;box-shadow:none!important}
+.t6-trust-item:first-child{border-left:0!important;padding-left:0!important}
+.t6-trust-item__icon{display:flex!important;align-items:center!important;justify-content:center!important;width:38px!important;height:38px!important;flex:0 0 38px!important;border-radius:50%!important;background:#eef4e2!important;color:#4a6b2a!important}
 .t6-trust-item__label{display:block!important;font-size:.68rem!important;font-weight:600!important;letter-spacing:.09em!important;text-transform:uppercase!important;color:#7a8570!important;line-height:1.35!important}
 .t6-trust-item__value{display:block!important;font-size:.95rem!important;font-weight:600!important;color:#22301a!important;line-height:1.35!important}
-@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}}
-@media(max-width:520px){.t6-trust-item{padding:.8rem!important;gap:.65rem!important}.t6-trust-item__icon{width:36px!important;height:36px!important;flex-basis:36px!important}.t6-trust-item__value{font-size:.88rem!important}}
+@media(max-width:900px){.t6-trust-strip__grid{grid-template-columns:repeat(2,1fr)!important}.t6-trust-item{padding:.9rem 1rem!important}.t6-trust-item:nth-child(3){border-left:0!important;padding-left:0!important}}
+@media(max-width:520px){.t6-trust-item{gap:.6rem!important;padding:.8rem .7rem!important}.t6-trust-item__icon{width:32px!important;height:32px!important;flex-basis:32px!important}.t6-trust-item__value{font-size:.86rem!important}}
 </style>
 </head>
   <body>
@@ -462,25 +463,6 @@
       <h1 style="color:#fff;margin:0 0 1.1rem;">Rodent Control Fairfax, VA</h1>
       <p style="color:rgba(255,255,255,.88);font-size:1.1rem;line-height:1.65;max-width:640px;margin:0 0 1.75rem;">We remove mice and rats, seal the openings they use and help you clean up safely. Scratching in the walls or droppings in the kitchen can mean rodents have moved in. If you're dealing with this near Old Town Fairfax in 22030 or out in Fairfax Station, ask us to inspect your home and show you what we find. You'll get a written estimate before any work starts.</p>
 
-      <ul style="list-style:none;padding:0;margin:0 0 2rem;display:grid;gap:.5rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));max-width:640px;">
-        
-        <li style="display:flex;align-items:center;gap:.55rem;color:rgba(255,255,255,.92);font-size:.97rem;">
-          <span class="t6-checkmark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-          <span>Inspection Before Sealing</span>
-        </li>
-        <li style="display:flex;align-items:center;gap:.55rem;color:rgba(255,255,255,.92);font-size:.97rem;">
-          <span class="t6-checkmark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-          <span>Mouse and Rat Focus</span>
-        </li>
-        <li style="display:flex;align-items:center;gap:.55rem;color:rgba(255,255,255,.92);font-size:.97rem;">
-          <span class="t6-checkmark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-          <span>Steel Mesh Sealing</span>
-        </li>
-        <li style="display:flex;align-items:center;gap:.55rem;color:rgba(255,255,255,.92);font-size:.97rem;">
-          <span class="t6-checkmark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-          <span>Written Estimate</span>
-        </li>
-      </ul>
 
       <div style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
         <a href="tel:+17039348877" class="t6-btn t6-btn-primary" style="font-size:1.02rem;padding:1rem 1.85rem;">
@@ -488,42 +470,6 @@
           Call (703) 934-8877
         </a>
         <a href="#contact" class="t6-link-grow t6-link-grow--on-ink" style="font-size:1rem;letter-spacing:.02em;">Request an Inspection <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-      </div>
-    </div>
-  </div>
-</section>
-      
-<section class="t6-trust-strip" aria-label="Why customers trust us">
-  <div class="t6-container">
-    <div class="t6-trust-strip__grid">
-      
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Attic to foundation check</span>
-          <span class="t6-trust-item__value">Inspection first</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Mouse & rat focus</span>
-          <span class="t6-trust-item__value">Ask about other pests</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Fairfax city & county</span>
-          <span class="t6-trust-item__value">Six ZIP codes served</span>
-        </span>
-      </div>
-      <div class="t6-trust-item" data-sal="fade">
-        <span class="t6-trust-item__icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
-        <span style="display:flex;flex-direction:column;gap:2px;">
-          <span class="t6-trust-item__label">Sealed, then rechecked</span>
-          <span class="t6-trust-item__value">Follow-up visits</span>
-        </span>
       </div>
     </div>
   </div>
